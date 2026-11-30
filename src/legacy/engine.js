@@ -199,6 +199,13 @@
 
       this.io = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
+          // Se o elemento já passou acima da viewport (rolagem rápida/salto),
+          // revela na hora para não deixar o translate esticando a página.
+          if (!e.isIntersecting && e.boundingClientRect.bottom <= 0) {
+            e.target.classList.add('in');
+            this.io.unobserve(e.target);
+            return;
+          }
           if (!e.isIntersecting) return;
           const el = e.target;
           const siblings = el.parentElement

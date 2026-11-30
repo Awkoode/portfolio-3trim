@@ -436,14 +436,100 @@ export default function Page() {
       </section>
       {" "}
       <section className={"trimestre reveal trimester-section"} data-trimester={"3"}>
-        <h1 style={{ "padding": "100px" }} align={"center"}>
-          {"3º Trimestre - Em produção..."}
-        </h1>
-        {" "}
-        <div className={"activities activities-empty"}>
-          <p className={"placeholder"}>
-            {"Nenhuma atividade cadastrada ainda para este trimestre."}
-          </p>
+        <div className={"activities"}>
+          <article className={"activity reveal"}>
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                <div className={"media-frame image"} aria-hidden={"true"}>
+                  <div className={"media-badge"}>infográfico</div>
+                  <img src={"ATIVINATURAS 1.png"} alt={"Ciclos Biogeoquímicos — Lago de Sobradinho"} />
+                </div>
+              </div>
+            </div>
+            {" "}
+            <div className={"content"}>
+              <h3>
+                {"Ciclos Biogeoquímicos"}
+              </h3>
+              {" "}
+              <p>
+                {"Infográfico sobre o excesso de fertilizantes e o desequilíbrio dos ciclos do nitrogênio e do fósforo, com o caso do Lago de Sobradinho (BA)."}
+              </p>
+              {" "}
+              <button className={"open-popup"} aria-expanded={"false"}>
+                {"Habilidades"}
+              </button>
+              {" "}
+              <div className={"popup"} role={"dialog"} aria-hidden={"true"}>
+                <div className={"popup-body"}>
+                  <p>
+                    {"C1 - Compreender as ciências naturais e as tecnologias como construções humanas associadas à cultura dos povos e suas visões de mundo. "}
+                    <br />
+                    {"\nH4 - Identificar, em textos, diagramas, gráficos, imagens e tabelas, informações relevantes para compreender um fenômeno ou conceito relacionado às Ciências da Natureza. "}
+                    <br />
+                    {"\nC2 – Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica. "}
+                    <br />
+                    {"\nH11 - Empregar procedimentos e práticas de observação, levantamento de hipótese, experimentação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza. "}
+                    <br />
+                    {"\nC5 – Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos. "}
+                    <br />
+                    {"\nH24 - Descrever as propriedades físicas, químicas e/ou biológicas dos materiais relacionando-os às finalidades as quais se destinam."}
+                  </p>
+                  {" "}
+                  <button className={"close-popup"}>
+                    {"Fechar"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className={"activity reveal"}>
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                <div className={"media-frame pdf"} aria-hidden={"true"}>
+                  <div className={"media-badge"}>apresentação</div>
+                  <iframe
+                    src={"infofuncionamentomotor.pdf"}
+                    title={"Magnetismo no mundo real — apresentação"}
+                    loading={"lazy"}
+                  />
+                </div>
+              </div>
+            </div>
+            {" "}
+            <div className={"content"}>
+              <h3>
+                {"Magnetismo no mundo real"}
+              </h3>
+              {" "}
+              <p>
+                {"Desenvolvi um infográfico que explora o funcionamento do motor elétrico e a aplicação de tecnologias magnéticas na indústria e no cotidiano, utilizando nomenclatura científica adequada para detalhar seus processos de operação."}
+              </p>
+              {" "}
+              <button className={"open-popup"} aria-expanded={"false"}>
+                {"Habilidades"}
+              </button>
+              {" "}
+              <div className={"popup"} role={"dialog"} aria-hidden={"true"}>
+                <div className={"popup-body"}>
+                  <p>
+                    {"C5 - Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos produtivos: indústria, manufatura, agricultura, agroindústria, extrativismo. "}
+                    <br />
+                    {"\nH26 - Utilizar manuais para conhecer os processos de instalação e operação de diferentes equipamentos. "}
+                    <br />
+                    {"\nH27 - Executar testes de controle para a comparação de serviços, materiais e produtos, utilizando parâmetros como custo e eficiência, empregabilidade, efeito colateral, riscos e benefícios. "}
+                    <br />
+                    {"\nH28 - Reconhecer e utilizar nomenclatura e códigos científicos e tecnológicos para caracterizar materiais, substâncias e processos."}
+                  </p>
+                  {" "}
+                  <button className={"close-popup"}>
+                    {"Fechar"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
     </main>

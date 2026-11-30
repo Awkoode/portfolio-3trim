@@ -1,5 +1,10 @@
 /* Gerado a partir de linguagens.html (marcado original, sem alterações de conteúdo). */
+import { useState } from 'react';
+
 export default function Page() {
+  const [mediaSecos, setMediaSecos] = useState("sangue");
+  const [mediaRedacao, setMediaRedacao] = useState("redacao1");
+
   return (
     <>
     <div className={"curtain"} aria-hidden={"true"}>
@@ -306,19 +311,44 @@ export default function Page() {
       <section className={"trimestre reveal trimester-section"} data-trimester={"3"}>
         <div className={"activities"}>
           <article className={"activity reveal activity--gallery"}>
-            <div className={"image" aria-hidden={"true"}}>
-              <iframe
-                src={"https://sanguelatino.netlify.app/"}
-                width={"100%"}
-                height={"600"}
-                style={{ border: "none", borderRadius: "10px" }}
-                loading={"lazy"}
-                title={"Sangue Latino"}
-              />
-            </div>
-            {" "}
-            <div className={"image" aria-hidden={"true"}}>
-              <img src={"ATIVIDADELING 3trim1.jpg"} alt={"Secos e Molhados — atividade 1"} />
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                {mediaSecos === "sangue" ? (
+                  <div className={"media-frame video"} aria-hidden={"true"}>
+                    <div className={"media-badge"}>site</div>
+                    <iframe
+                      src={"https://sanguelatino.netlify.app/"}
+                      title={"Sangue Latino"}
+                      loading={"lazy"}
+                    />
+                  </div>
+                ) : (
+                  <div className={"media-frame image"} aria-hidden={"true"}>
+                    <div className={"media-badge"}>imagem</div>
+                    <img src={"ATIVIDADELING 3trim1.jpg"} alt={"Secos e Molhados — atividade 1"} />
+                  </div>
+                )}
+              </div>
+              <div className={"media-picker-wrap"}>
+                <div className={"media-buttons"}>
+                  <button
+                    type={"button"}
+                    className={"media-btn " + (mediaSecos === "sangue" ? "active" : "")}
+                    onClick={() => setMediaSecos("sangue")}
+                    aria-pressed={mediaSecos === "sangue"}
+                  >
+                    {"1"}
+                  </button>
+                  <button
+                    type={"button"}
+                    className={"media-btn " + (mediaSecos === "atividade1" ? "active" : "")}
+                    onClick={() => setMediaSecos("atividade1")}
+                    aria-pressed={mediaSecos === "atividade1"}
+                  >
+                    {"2"}
+                  </button>
+                </div>
+              </div>
             </div>
             {" "}
             <div className={"content"}>
@@ -353,12 +383,40 @@ export default function Page() {
           </article>
           {" "}
           <article className={"activity reveal"}>
-            <div className={"image" aria-hidden={"true"}}>
-              <img src={"ATIVIDADELING 3trim2.jpg"} alt={"Redação ENEM — mídia 1"} />
-            </div>
-            {" "}
-            <div className={"image" aria-hidden={"true"}}>
-              <img src={"ATIVIDADELING 3trim2 2md.jpg"} alt={"Redação ENEM — mídia 2"} />
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                {mediaRedacao === "redacao1" ? (
+                  <div className={"media-frame image"} aria-hidden={"true"}>
+                    <div className={"media-badge"}>imagem</div>
+                    <img src={"ATIVIDADELING 3trim2.jpg"} alt={"Redação ENEM — mídia 1"} />
+                  </div>
+                ) : (
+                  <div className={"media-frame image"} aria-hidden={"true"}>
+                    <div className={"media-badge"}>imagem</div>
+                    <img src={"ATIVIDADELING 3trim2 2md.jpg"} alt={"Redação ENEM — mídia 2"} />
+                  </div>
+                )}
+              </div>
+              <div className={"media-picker-wrap"}>
+                <div className={"media-buttons"}>
+                  <button
+                    type={"button"}
+                    className={"media-btn " + (mediaRedacao === "redacao1" ? "active" : "")}
+                    onClick={() => setMediaRedacao("redacao1")}
+                    aria-pressed={mediaRedacao === "redacao1"}
+                  >
+                    {"1"}
+                  </button>
+                  <button
+                    type={"button"}
+                    className={"media-btn " + (mediaRedacao === "redacao2" ? "active" : "")}
+                    onClick={() => setMediaRedacao("redacao2")}
+                    aria-pressed={mediaRedacao === "redacao2"}
+                  >
+                    {"2"}
+                  </button>
+                </div>
+              </div>
             </div>
             {" "}
             <div className={"content"}>

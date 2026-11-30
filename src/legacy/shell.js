@@ -214,6 +214,14 @@
 
   /* ---------- boot ---------- */
   function boot() {
+    // Aplica o tema salvo em todas as páginas — inclusive a home, que não
+    // tem o botão do cabeçalho e antes ficava sempre no tema claro.
+    if (!isAds()) {
+      let dark = false;
+      try { dark = localStorage.getItem('pw-theme') === 'dark'; } catch (e) { /* ignorar */ }
+      if (window.Portfolio && window.Portfolio.Theme) window.Portfolio.Theme.apply(dark, false);
+      else body.classList.toggle('dark', dark);
+    }
     applyVisuals();
     syncUI();
     initNav();

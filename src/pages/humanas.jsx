@@ -1,5 +1,9 @@
 /* Gerado a partir de humanas.html (marcado original, sem alterações de conteúdo). */
+import { useState } from 'react';
+
 export default function Page() {
+  const [mediaPosGuerra, setMediaPosGuerra] = useState("pdf");
+
   return (
     <>
     <div className={"curtain"} aria-hidden={"true"}>
@@ -330,14 +334,196 @@ export default function Page() {
       </section>
       {" "}
       <section className={"trimestre reveal trimester-section"} data-trimester={"3"}>
-        <h1 style={{ "padding": "100px" }} align={"center"}>
-          {"3º Trimestre - Em produção..."}
-        </h1>
-        {" "}
-        <div className={"activities activities-empty"}>
-          <p className={"placeholder"}>
-            {"Nenhuma atividade cadastrada ainda para este trimestre."}
-          </p>
+        <div className={"activities"}>
+          <article className={"activity reveal"}>
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                <div className={"media-frame pdf"} aria-hidden={"true"}>
+                  <div className={"media-badge"}>documento</div>
+                  <iframe
+                    src={"JURI SIMULADO.pdf"}
+                    title={"Júri simulado — documento"}
+                    loading={"lazy"}
+                  />
+                </div>
+              </div>
+            </div>
+            {" "}
+            <div className={"content"}>
+              <h3>
+                {"Júri simulado"}
+              </h3>
+              {" "}
+              <p>
+                {"Participei de um júri simulado sobre a Era Vargas, debatendo os impactos de suas decisões políticas e econômicas. Foram discutidos temas como industrialização, direitos trabalhistas, propaganda, censura e repressão política, com argumentos de defesa e acusação para chegar a um veredito final."}
+              </p>
+              {" "}
+              <button className={"open-popup"} aria-expanded={"false"}>
+                {"Habilidades"}
+              </button>
+              {" "}
+              <div className={"popup"} role={"dialog"} aria-hidden={"true"}>
+                <div className={"popup-body"}>
+                  <p>
+                    {"H30 - Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações ou nas políticas públicas. "}
+                    <br />
+                    {"\nH27 - Analisar hipóteses e questões ambientais, sociais, econômicas, políticas e culturais, a partir de leituras e debates. "}
+                    <br />
+                    {"\nH26 - Comparar pontos de vista e ações sobre práticas do indivíduo ou grupo social em diferentes contextos."}
+                  </p>
+                  {" "}
+                  <button className={"close-popup"}>
+                    {"Fechar"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className={"activity reveal"}>
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                {mediaPosGuerra === "pdf" ? (
+                  <div className={"media-frame pdf"} aria-hidden={"true"}>
+                    <div className={"media-badge"}>relatório</div>
+                    <iframe
+                      src={"relatorio_bretton_woods.pdf"}
+                      title={"Mundo Pós-Guerra — relatório"}
+                      loading={"lazy"}
+                    />
+                  </div>
+                ) : (
+                  <div className={"media-frame file"}>
+                    <div className={"media-badge"}>apresentação</div>
+                    <div className={"file-card"}>
+                      <div className={"file-icon"}>
+                        {"PPTX"}
+                      </div>
+                      <p className={"file-title"}>
+                        {"Bretton Woods"}
+                      </p>
+                      <span className={"file-meta"}>
+                        {"PowerPoint · 9 slides"}
+                      </span>
+                      <a
+                        className={"file-open"}
+                        href={"apresentacao_bretton_woods.pptx"}
+                        download={"apresentacao_bretton_woods.pptx"}
+                      >
+                        {"Abrir apresentação"}
+                      </a>
+                    </div>
+                  </div>
+                )}
+              </div>
+              <div className={"media-picker-wrap"}>
+                <div className={"media-buttons"}>
+                  <button
+                    type={"button"}
+                    className={"media-btn " + (mediaPosGuerra === "pdf" ? "active" : "")}
+                    onClick={() => setMediaPosGuerra("pdf")}
+                    aria-pressed={mediaPosGuerra === "pdf"}
+                  >
+                    {"1"}
+                  </button>
+                  <button
+                    type={"button"}
+                    className={"media-btn " + (mediaPosGuerra === "pptx" ? "active" : "")}
+                    onClick={() => setMediaPosGuerra("pptx")}
+                    aria-pressed={mediaPosGuerra === "pptx"}
+                  >
+                    {"2"}
+                  </button>
+                </div>
+              </div>
+            </div>
+            {" "}
+            <div className={"content"}>
+              <h3>
+                {"Mundo Pós-Guerra"}
+              </h3>
+              {" "}
+              <p>
+                {"Realizei uma pesquisa sobre a reorganização do mundo após a Segunda Guerra Mundial, analisando as mudanças políticas, econômicas e geopolíticas. Também desenvolvi argumentos sobre instituições como a ONU, o FMI e o Banco Mundial, relacionando os acontecimentos de 1945 com o cenário mundial atual."}
+              </p>
+              {" "}
+              <button className={"open-popup"} aria-expanded={"false"}>
+                {"Habilidades"}
+              </button>
+              {" "}
+              <div className={"popup"} role={"dialog"} aria-hidden={"true"}>
+                <div className={"popup-body"}>
+                  <p>
+                    {"C2 - H10"}
+                    <br />
+                    {"\nC4 - H22, H26, H27"}
+                  </p>
+                  {" "}
+                  <button className={"close-popup"}>
+                    {"Fechar"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className={"activity reveal"}>
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                <div className={"media-frame file"}>
+                  <div className={"media-badge"}>apresentação</div>
+                  <div className={"file-card"}>
+                    <div className={"file-icon"}>
+                      {"PPTX"}
+                    </div>
+                    <p className={"file-title"}>
+                      {"Brasil Anos 50"}
+                    </p>
+                    <span className={"file-meta"}>
+                      {"PowerPoint · 18 slides"}
+                    </span>
+                    <a
+                      className={"file-open"}
+                      href={"brasil_anos_50.pptx"}
+                      download={"brasil_anos_50.pptx"}
+                    >
+                      {"Abrir apresentação"}
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            {" "}
+            <div className={"content"}>
+              <h3>
+                {"Brasil Anos 50"}
+              </h3>
+              {" "}
+              <p>
+                {"Elaborei uma apresentação sobre o Brasil na década de 1950, mostrando as principais mudanças na economia, política, sociedade e cultura. Também apresentei os presidentes que governaram o país nesse período e trouxe imagens que ilustram como era a vida naquela época."}
+              </p>
+              {" "}
+              <button className={"open-popup"} aria-expanded={"false"}>
+                {"Habilidades"}
+              </button>
+              {" "}
+              <div className={"popup"} role={"dialog"} aria-hidden={"true"}>
+                <div className={"popup-body"}>
+                  <p>
+                    {"H36 – Propor interpretações e soluções para problemas identificados no contexto social brasileiro. "}
+                    <br />
+                    {"\nH39 – Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e ambientais no contexto da sociedade brasileira. "}
+                    <br />
+                    {"\nH40 – Analisar o processo de formação das instituições sociais e políticas, compreendendo seu papel na sociedade."}
+                  </p>
+                  {" "}
+                  <button className={"close-popup"}>
+                    {"Fechar"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
     </main>

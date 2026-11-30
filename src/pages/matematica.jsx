@@ -234,14 +234,51 @@ export default function Page() {
       </section>
       {" "}
       <section className={"trimestre reveal trimester-section"} data-trimester={"3"}>
-        <h1 style={{ "padding": "100px" }} align={"center"}>
-          {"3º Trimestre - Em produção..."}
-        </h1>
-        {" "}
-        <div className={"activities activities-empty"}>
-          <p className={"placeholder"}>
-            {"Nenhuma atividade cadastrada ainda para este trimestre."}
-          </p>
+        <div className={"activities"}>
+          <article className={"activity reveal"}>
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                <div className={"media-frame pdf"} aria-hidden={"true"}>
+                  <div className={"media-badge"}>apresentação</div>
+                  <iframe
+                    src={"apresentacao ciclo trigonometrico.pdf"}
+                    title={"Ciclo Trigonométrico — apresentação"}
+                    loading={"lazy"}
+                  />
+                </div>
+              </div>
+            </div>
+            {" "}
+            <div className={"content"}>
+              <h3>
+                {"Ciclo Trigonométrico"}
+              </h3>
+              {" "}
+              <p>
+                {"Fizemos a fabricação física de um ciclo trigonométrico interativo em MDF com hastes móveis, evoluindo do planejamento e prototipagem inicial com materiais reciclados para um modelo prático. A ferramenta possibilita a exploração tátil de graus, radianos, quadrantes e das funções seno, cosseno e tangente em sala de aula."}
+              </p>
+              {" "}
+              <button className={"open-popup"} aria-expanded={"false"}>
+                {"Habilidades"}
+              </button>
+              {" "}
+              <div className={"popup"} role={"dialog"} aria-hidden={"true"}>
+                <div className={"popup-body"}>
+                  <p>
+                    {"C2 - Reconhecer e utilizar a linguagem algébrica e suas representações como a linguagem das ciências, necessária para expressar a relação entre grandezas e criar modelos descritivos permitindo conexões da matemática com fenômenos, sistemas naturais e tecnológicos. "}
+                    <br />
+                    {"\nH 5 - Ler e interpretar diferentes linguagens e representações envolvendo variações de grandezas. "}
+                    <br />
+                    {"\nH 16 - Compreender e construir modelos que correspondem a fenômenos periódicos."}
+                  </p>
+                  {" "}
+                  <button className={"close-popup"}>
+                    {"Fechar"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
     </main>

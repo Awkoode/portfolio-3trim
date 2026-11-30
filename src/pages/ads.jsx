@@ -83,7 +83,7 @@ export default function Page() {
             <span>
               {"stack"}
             </span>
-            {"HTML · CSS · JS"}
+            {"React"}
           </div>
           {" "}
           <div>
@@ -115,6 +115,10 @@ export default function Page() {
           {" "}
           <button type={"button"} className={"area-tab active"} data-area={"desenvolvimento"}>
             {"Programação de aplicativos"}
+          </button>
+          {" "}
+          <button type={"button"} className={"area-tab"} data-area={"hackaton"}>
+            {"Hackaton"}
           </button>
         </div>
       </section>
@@ -205,7 +209,7 @@ export default function Page() {
             <div className={"content"}>
               <div className={"head"}>
                 <span>
-                  {"02 / Programação de aplicativos"}
+                  {"02 / Desenvolvimento de Sistemas"}
                 </span>
                 <span className={"tag"}>
                   <a href={"https://github.com/sessentaeseis/RinhaSenai2026FullStack.git"} target={"_blank"} rel={"noopener noreferrer"}>
@@ -399,6 +403,34 @@ export default function Page() {
               {" "}
               <p className={"maply-footer-desc"}>
                 {"App web para reportar e acompanhar problemas de mobilidade urbana em Florianópolis — front-end, UX e integração com mapa interativo."}
+              </p>
+            </div>
+          </article>
+        </section>
+        {" "}
+        {" "}
+        <section className={"area-section"} data-area={"hackaton"}>
+          <article className={"activity reveal"}>
+            <div className={"media-selector"}>
+              <div className={"media-stage"}>
+                <div className={"media-frame pdf"} aria-hidden={"true"}>
+                  <div className={"media-badge"}>documento</div>
+                  <iframe
+                    src={"hackaton.pdf"}
+                    title={"Hackaton 2026 — documento"}
+                    loading={"lazy"}
+                  />
+                </div>
+              </div>
+            </div>
+            {" "}
+            <div className={"content"}>
+              <h3>
+                {"Hackaton 2026"}
+              </h3>
+              {" "}
+              <p>
+                {"Um hackathon destinado a resolver o desafio da demanda de público jovem no setor de TV: como aumentar essa demanda? O que atrai os jovens?"}
               </p>
             </div>
           </article>
